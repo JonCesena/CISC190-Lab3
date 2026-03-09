@@ -1,13 +1,14 @@
 import java.util.Scanner;
 
 /**
- * 
- * @author (your name)
+ * This application highlights the switch statement. It asks for a
+ * set of numbers, then replies using a set of cases.
+ * @author Jon Cesena
  * @version v1.0
  * @since 3/8/2026
  */
 
-public class ProbChall_1
+public class ProgChall_1
 {
     public static void main(String[] args)
     {
